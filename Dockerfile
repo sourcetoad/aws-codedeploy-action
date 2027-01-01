@@ -1,4 +1,4 @@
-FROM amazon/aws-cli:2.42.5
+FROM amazon/aws-cli:2.44.9
 
 # Move files in for deployment & cleanup
 COPY deploy.sh /deploy.sh
